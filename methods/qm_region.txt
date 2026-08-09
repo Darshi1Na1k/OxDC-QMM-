@@ -1,1 +1,26 @@
+QM region for OxDC QM/MM MD
 
+Residues included:
+- HIS107
+- HIS109
+- GLU113
+- HIS152
+- Mn2+ residue 397
+- GLX residue 398
+
+Total QM atoms: 73
+
+QM charge: 0
+Multiplicity: 6
+
+QM method:
+GFN2-xTB
+
+Embedding:
+Electrostatic embedding
+
+Link atoms:
+8 peptide-boundary link hydrogens
+
+Mn residue 396 excluded.
+Mn residue 397 included as the active metal center.
